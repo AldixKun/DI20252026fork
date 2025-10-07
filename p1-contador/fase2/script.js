@@ -168,3 +168,4 @@ function muerte() {
   for (const n of estado.keys()) estado.set(n, 0);
   renderLista();
 }
+//Y ya estaria
